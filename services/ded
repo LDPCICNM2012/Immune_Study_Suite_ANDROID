@@ -1,0 +1,36 @@
+# main.py
+#
+# Punto de arranque. En CustomTkinter esto lo hacía "if __name__ == '__main__':
+# app = PantallaLogin(); app.mainloop()". Aquí es ft.app(target=main): Flet
+# llama a main(page) una vez, y `page` es tu "ventana" — pero en vez de
+# crear ventanas nuevas para cada pantalla, vas cambiando el contenido de
+# esta misma page.
+
+import flet as ft
+
+from views.login_view import login_view
+
+
+def main(page: ft.Page):
+    page.title = "KernosAI"
+    page.theme_mode = ft.ThemeMode.DARK
+    page.horizontal_alignment = ft.CrossAxisAlignment.CENTER
+    page.scroll = ft.ScrollMode.AUTO
+    page.padding = 0
+
+    def mostrar_dashboard(sesion):
+        # Esto sustituye a lo que hacía self.destroy() en PantallaLogin:
+        # en vez de cerrar una ventana y abrir otra, vaciamos la página
+        # actual y ponemos el contenido siguiente.
+        page.controls.clear()
+        page.add(
+            ft.Text(f"Bienvenido, {sesion['nombre']} ({sesion['rol']})", size=20)
+            # Aquí, cuando migremos DashboardEstudios, irá:
+            # dashboard_view(page, sesion)
+        )
+        page.update()
+
+    page.add(login_view(page, on_login_exitoso=mostrar_dashboard))
+
+
+ft.app(target=main)
