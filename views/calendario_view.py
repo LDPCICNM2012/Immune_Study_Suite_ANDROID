@@ -6,7 +6,7 @@ import flet as ft
 
 def calendario_view(page: ft.Page, sesion: dict):
     email = sesion.get("email","default").replace("@","_").replace(".","_")
-    key   = f"kernos.agenda.{email}"
+    key   = f"kernoss.agenda.{email}"
 
     eventos = {}
     hoy     = datetime.now()

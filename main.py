@@ -7,7 +7,7 @@ from services             import storage
 
 
 def main(page: ft.Page):
-    page.title      = "KernosAI"
+    page.title      = "KernosssAI"
     page.theme_mode = ft.ThemeMode.DARK
     page.horizontal_alignment = ft.CrossAxisAlignment.CENTER
     page.scroll  = ft.ScrollMode.AUTO

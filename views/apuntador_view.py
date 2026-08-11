@@ -2,12 +2,12 @@ import json
 import flet as ft
 
 
-STORAGE_KEY = "kernos.notas"
+STORAGE_KEY = "kernoss.notas"
 
 
 def apuntador_view(page: ft.Page, sesion: dict):
     email = sesion.get("email", "default").replace("@","_").replace(".","_")
-    key   = f"kernos.notas.{email}"
+    key   = f"kernoss.notas.{email}"
 
     notas = {}
     nota_actual = {"nombre": None}

@@ -1,5 +1,5 @@
 """
-Módulo de Mapas Mentales — KernosAI
+Módulo de Mapas Mentales — KernosssAI
 La IA genera un esquema en Markdown con jerarquía (#, ##, ###)
 y markmap.js lo convierte en un mapa mental interactivo en tiempo real.
 """
@@ -33,7 +33,7 @@ const { Transformer } = window.markmapLib;
 const transformer = new Transformer();
 
 window.renderMarkmap = function(md) {
-  const { root, features } = transformer.transform(md || "# KernosIA\\n## Esperando tema...");
+  const { root, features } = transformer.transform(md || "# KernosssIA\\n## Esperando tema...");
   const { styles, scripts } = transformer.getUsedAssets(features);
   if (styles) loadCSS(styles);
   if (scripts) loadJS(scripts, { getMarkmap: () => window.markmap });
@@ -58,7 +58,7 @@ window.addEventListener("message", function(e) {
 });
 
 // Render inicial vacío
-window.renderMarkmap("# KernosIA\\n## Escribe un tema y pulsa Generar");
+window.renderMarkmap("# KernosssIA\\n## Escribe un tema y pulsa Generar");
 </script>
 </body>
 </html>"""
@@ -130,7 +130,7 @@ def mindmap_view(page: ft.Page, sesion: dict):
 
                 # Alternativa: recargar con el contenido nuevo
                 webview.url = ("data:text/html;charset=utf-8," +
-                               MARKMAP_HTML.replace("# KernosIA\\n## Escribe un tema y pulsa Generar",
+                               MARKMAP_HTML.replace("# KernosssIA\\n## Escribe un tema y pulsa Generar",
                                                     md.replace("\n", "\\n").replace('"', '\\"')).replace("\n",""))
                 lbl_estado.value = "✅ Mapa generado"
                 page.update()

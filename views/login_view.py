@@ -92,7 +92,7 @@ def login_view(page: ft.Page, on_login_exitoso):
 
     return ft.Column([
         ft.Container(height=50),
-        ft.Text("Kernos\nAI", size=36, weight=ft.FontWeight.BOLD,
+        ft.Text("Kernoss\nAI", size=36, weight=ft.FontWeight.BOLD,
                 color="#1f6aa5", text_align=ft.TextAlign.CENTER),
         ft.Text("2026 Edition", size=14, color="#888888"),
         ft.Container(height=20),

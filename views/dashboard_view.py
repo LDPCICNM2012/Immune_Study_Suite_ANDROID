@@ -91,7 +91,7 @@ def dashboard_view(page: ft.Page, sesion: dict, on_logout):
             ft.Container(
                 content=ft.Column([
                     ft.Container(height=10),
-                    ft.Text("Kernos AI", size=22, weight=ft.FontWeight.BOLD, color="#1f6aa5"),
+                    ft.Text("Kernosss AI", size=22, weight=ft.FontWeight.BOLD, color="#1f6aa5"),
                     ft.Text("2026 Edition", size=11, color="#555555"),
                     ft.Container(height=8),
                     cabecera,
@@ -122,7 +122,7 @@ def dashboard_view(page: ft.Page, sesion: dict, on_logout):
 
     return ft.Column([
         ft.AppBar(
-            title=ft.Text("KernosAI", weight=ft.FontWeight.BOLD),
+            title=ft.Text("KernosssAI", weight=ft.FontWeight.BOLD),
             bgcolor="#0f0f1a",
             leading=ft.IconButton(ft.Icons.MENU, on_click=abrir_menu),
         ),
